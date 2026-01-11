@@ -1,0 +1,33 @@
+<header class="header">
+  <nav class="nav">
+    <a class="brand" href="index.html" aria-label="Volver al inicio">
+      <span class="brand__dot"></span>
+      <span class="brand__text">Christian</span>
+    </a>
+
+    <!-- Toggle sin JS -->
+    <input type="checkbox" id="nav-toggle" class="nav__checkbox" aria-hidden="true">
+
+    <!-- Botón hamburguesa -->
+    <label for="nav-toggle" class="nav__toggle" aria-label="Abrir menú">
+      <span class="nav__icon" aria-hidden="true"></span>
+    </label>
+
+    <!-- Menú -->
+    <ul class="nav__list" id="navList">
+      <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+      <li><a href="juegos.html" data-i18n="nav.games">Juegos</a></li>
+      <li><a href="musica.html" data-i18n="nav.music">Musica</a></li>
+      <li><a href="viajes.html" data-i18n="nav.travel">Viajes</a></li>
+      <li><a href="motociclismo.html" data-i18n="nav.motorcycle">Motociclismo</a></li>
+      <li><a href="podologia.html" data-i18n="nav.podiatry">Podologia</a></li>
+      <li><a href="autos.html" data-i18n="nav.cars">Autos</a></li>
+
+      <!-- Switch de idioma -->
+      <li class="lang-switcher" aria-label="Selector de idioma">
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="en">EN</button>
+      </li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christian Martinez</title>
+
+    <meta name="description" content="Portafolio web de Christian Martinez">
+    <meta name="keywords" content="pagina web, desarrollador web, frontend, backend">
+    <meta name="author" content="Christian Martinez">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:title" content="Portafolio web">
+    <meta property="og:description" content="Christian Martinez desarrollador web">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.tupagina.com">
+    <meta property="og:image" content="https://www.tupagina.com/imagen.jpg">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="floating-whatsapp.css">
+    <link rel="icon" href="imagenes/logo-portafolio.png" type="image/png">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="header-top">
+
+            <div class="header-brand">
+                <a href="#inicio">Christian</a>
+            </div>
+
+            <input type="checkbox" id="nav-toggle">
+
+            <label for="nav-toggle" class="nav-toggle-label" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="header-nav">
+                <ul>
+                    <li><a href="#inicio" data-i18n="nav.home">Inicio</a></li>
+                    <li><a href="#acerca" data-i18n="nav.about">Acerca de</a></li>
+                    <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="#experiencia" data-i18n="nav.experience">Experiencia</a></li>
+                    <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+                    <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+
+                    <!-- Selector de idioma -->
+                    <li class="lang-switcher" aria-label="Selector de idioma">
+                        <button type="button" data-lang="es">ES</button>
+                        <button type="button" data-lang="en">EN</button>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <div class="header-hero" id="inicio">
+            <div class="hero-content">
+
+                <div class="profile-wrapper reveal" style="transition-delay: 0s;">
+                    <img src="imagenes/yo3.jpeg" alt="Christian Martinez">
+                </div>
+
+                <h1 class="reveal" style="transition-delay: 0.12s;">Christian Martinez</h1>
+                <h2 class="reveal" style="transition-delay: 0.24s;" data-i18n="hero.role">Desarrollador Web Front-End
+                </h2>
+
+                <div class="social-icons reveal" style="transition-delay: 0.36s;">
+                    <a href="https://www.facebook.com/?locale=es_LA" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="X">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/christian-daniel-mart%C3%ADnez-s%C3%A1nchez-53136623b/"
+                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.instagram.com/christianms28/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/528118637710?text=Hola%20vi%20tu%20portafolio%20y%20me%20gustaria%20contactarte"
+                        target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="about-section" id="acerca">
+            <div class="about-container">
+
+                <h2 class="section-title reveal" style="transition-delay: 0s;" data-i18n="about.title">Acerca de mí</h2>
+
+                <div class="about-content">
+
+                    <div class="about-image reveal" style="transition-delay: 0.12s;">
+                        <div class="image-bg"></div>
+                        <img src="imagenes/yo4.png" alt="Christian Martinez">
+                    </div>
+
+                    <div class="about-text">
+                        <p class="reveal" style="transition-delay: 0.24s;" data-i18n="about.p1">
+                            Soy Desarrollador Web Front-End enfocado en la creación de interfaces modernas, responsivas
+                            y centradas en la experiencia del usuario.
+                            Tengo experiencia desarrollando sitios web utilizando HTML, CSS y JavaScript, realizando
+                            maquetaciones web precisas con enfoque en Pixel Perfect Design, cuidando cada detalle visual
+                            para que el diseño final coincida fielmente con el prototipo.
+                        </p>
+
+                        <p class="reveal" style="transition-delay: 0.36s;" data-i18n="about.p2">
+                            Utilizo herramientas de Inteligencia Artificial como apoyo para mejorar la productividad,
+                            optimizar procesos y acelerar la resolución de problemas, manteniendo siempre un enfoque
+                            crítico y
+                            asegurando la calidad del código y del resultado final.
+                        </p>
+
+                        <p class="reveal" style="transition-delay: 0.48s;" data-i18n="about.p3">
+                            Me caracterizo por ser una persona creativa, autodidacta y comprometida, con facilidad para
+                            trabajar en equipo y aprender nuevas tecnologías.
+                            Busco formar parte de un equipo donde pueda aportar mis habilidades y seguir creciendo
+                            profesionalmente en el área del desarrollo web.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="about-extra">
+
+            <!-- 1️⃣ Detalles personales -->
+            <div class="about-box personal-info reveal" style="transition-delay: 0s;">
+                <h3 data-i18n="aboutExtra.personal.title">Detalles personales</h3>
+                <ul>
+                    <li><strong data-i18n="aboutExtra.personal.phoneLabel">Teléfono:</strong> +52 81 18 63 7710</li>
+                    <li>
+                        <strong data-i18n="aboutExtra.personal.addressLabel">Dirección:</strong>
+                        <span data-i18n="aboutExtra.personal.address">
+                            Rio Usumacinta #426, colonia dos rios, Guadalupe, Nuevo Leon, México
+                        </span>
+                    </li>
+                    <li><strong data-i18n="aboutExtra.personal.emailLabel">Correo:</strong> cdms28@hotmail.com</li>
+                    <li class="green-light">
+                        <strong data-i18n="aboutExtra.personal.availabilityLabel">Disponibilidad:</strong>
+                        <span data-i18n="aboutExtra.personal.availability">Tiempo completo/Disponible</span>
+                    </li>
+                    <li><strong data-i18n="aboutExtra.personal.websiteLabel">Website:</strong> www.miportafolio.com</li>
+                    <li>
+                        <strong data-i18n="aboutExtra.personal.birthLabel">Fecha de nacimiento:</strong>
+                        <span data-i18n="aboutExtra.personal.birth">28/04/1998 (27 años)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 2️⃣ Mapa -->
+            <div class="about-box location-map reveal" style="transition-delay: 0.12s;">
+                <h3 data-i18n="aboutExtra.map.title">Mi Domicilio</h3>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3595.7585387805184!2d-100.16398312393473!3d25.67929781200403!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8662c205d1cda45d%3A0xd75af1076dec9888!2sR%C3%ADo%20Usumacinta%20426%2C%20Dos%20R%C3%ADos%20Sector%20%C3%8CII%2C%2067196%20Guadalupe%2C%20N.L.!5e0!3m2!1ses!2smx!4v1767379506296!5m2!1ses!2smx"
+                    width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- 3️⃣ Intereses -->
+            <div class="about-box interests reveal" style="transition-delay: 0.24s;">
+                <h3 data-i18n="aboutExtra.interests.title">Intereses</h3>
+
+                <div class="interests-grid">
+                    <a href="juegos.html" class="interest-item" aria-label="Ver intereses: Juegos">
+                        <i class="fas fa-gamepad"></i>
+                        <span data-i18n="aboutExtra.interests.games">Juegos</span>
+                    </a>
+
+                    <a href="musica.html" class="interest-item" aria-label="Ver intereses: Música">
+                        <i class="fas fa-music"></i>
+                        <span data-i18n="aboutExtra.interests.music">Música</span>
+                    </a>
+
+                    <a href="viajes.html" class="interest-item" aria-label="Ver intereses: Viajes">
+                        <i class="fas fa-plane"></i>
+                        <span data-i18n="aboutExtra.interests.travel">Viajes</span>
+                    </a>
+
+                    <a href="motociclismo.html" class="interest-item" aria-label="Ver intereses: Motociclismo">
+                        <i class="fas fa-motorcycle"></i>
+                        <span data-i18n="aboutExtra.interests.motorcycle">Motociclismo</span>
+                    </a>
+
+                    <a href="podologia.html" class="interest-item" aria-label="Ver intereses: Podología">
+                        <i class="fas fa-shoe-prints"></i>
+                        <span data-i18n="aboutExtra.interests.podology">Podología</span>
+                    </a>
+
+                    <a href="autos.html" class="interest-item" aria-label="Ver intereses: Autos">
+                        <i class="fas fa-car"></i>
+                        <span data-i18n="aboutExtra.interests.cars">Autos</span>
+                    </a>
+                </div>
+            </div>
+
+
+            </div>
+
+            <div class="cv-wrapper reveal" style="transition-delay: 0.36s;">
+                <a href="imagenes/Christian DMTZ CV.pdf" download class="btn-cv" data-i18n="cv.download">
+                    Descargar CV
+                </a>
+            </div>
+
+        </section>
+
+        <!-- =====================
+     SECCIÓN HABILIDADES
+===================== -->
+        <section class="skills-section" id="habilidades">
+
+            <h2 class="section-title reveal" style="transition-delay: 0s;" data-i18n="skills.title">Habilidades</h2>
+
+            <div class="skills-container">
+
+                <!-- Technical Skills -->
+                <div class="skills-box reveal" style="transition-delay: 0.12s;">
+                    <h3 data-i18n="skills.technical">Habilidades Técnicas</h3>
+
+                    <div class="skill">
+                        <span>JavaScript</span>
+                        <div class="progress">
+                            <div class="progress-bar js"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>HTML & CSS</span>
+                        <div class="progress">
+                            <div class="progress-bar html"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>Photoshop</span>
+                        <div class="progress">
+                            <div class="progress-bar ps"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span>WordPress</span>
+                        <div class="progress">
+                            <div class="progress-bar wp"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Skills -->
+                <div class="skills-box reveal" style="transition-delay: 0.24s;">
+                    <h3 data-i18n="skills.professional">Habilidades Profesionales</h3>
+
+                    <div class="skill">
+                        <span data-i18n="skills.communication">Comunicación</span>
+                        <div class="progress">
+                            <div class="progress-bar com"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span data-i18n="skills.teamwork">Trabajo en equipo</span>
+                        <div class="progress">
+                            <div class="progress-bar team"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span data-i18n="skills.creativity">Creatividad</span>
+                        <div class="progress">
+                            <div class="progress-bar cre"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill">
+                        <span data-i18n="skills.dedication">Dedicación</span>
+                        <div class="progress">
+                            <div class="progress-bar ded"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="experience-section" id="experiencia">
+            <h2 class="section-title reveal" style="transition-delay: 0s;" data-i18n="experience.title">Experiencia</h2>
+
+            <div class="experience-container">
+
+                <!-- BLOQUE SUPERIOR -->
+                <div class="experience-top">
+
+                    <!-- TEXTO -->
+                    <div class="experience-text">
+                        <div class="experience-card">
+
+                            <span class="experience-date reveal" style="transition-delay: 0s;"
+                                data-i18n="experience.date">
+                                2020 – Presente
+                            </span>
+
+                            <h3 class="reveal" style="transition-delay: 0.12s;" data-i18n="experience.subtitle">
+                                Experiencia y Formación en Programación Web
+                            </h3>
+
+                            <h4 class="reveal" style="transition-delay: 0.24s;" data-i18n="experience.context">
+                                Universidad · Bootcamp · Proyectos Independientes
+                            </h4>
+
+                            <p class="reveal" style="transition-delay: 0.36s;" data-i18n="experience.p1">
+                                Mi primer acercamiento al mundo de la programación se dio en el año 2020,
+                                cuando ingresé a la Universidad Tecnológica de Nuevo León, donde cursé
+                                cinco semestres de la carrera ING en sistemas computacionales,
+                                adquiriendo bases importantes en lógica de programación y pensamiento
+                                estructurado. Por motivos personales, mi formación universitaria quedó
+                                inconclusa.
+                            </p>
+
+                            <p class="reveal" style="transition-delay: 0.48s;" data-i18n="experience.p2">
+                                Posteriormente, a finales de 2022, retomé formalmente mi camino en el
+                                desarrollo web al ingresar a un bootcamp de programación en la Academia X.
+                                Durante esta etapa fortalecí mis conocimientos en
+                                <strong>HTML</strong> y <strong>CSS</strong>, completando satisfactoriamente
+                                los módulos correspondientes y obteniendo mis certificados.
+                            </p>
+
+                            <p class="reveal" style="transition-delay: 0.60s;" data-i18n="experience.p3">
+                                A lo largo del periodo comprendido entre 2023 y 2025, he trabajado en diversos
+                                proyectos web para amigos y familiares, desarrollando sitios para sus
+                                negocios virtuales.
+                            </p>
+
+                            <p class="reveal" style="transition-delay: 0.72s;" data-i18n="experience.p4">
+                                Actualmente, he retomado mi formación con mayor enfoque y compromiso,
+                                con el objetivo de obtener mi certificación en
+                                <strong>JavaScript</strong>.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- CARTAS DERECHA -->
+                    <div class="experience-side">
+
+                        <!-- VIDEO -->
+                        <div class="side-card video-card reveal" style="transition-delay: 0.24s;">
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/sTIHdcqlFug?si=17Vk3l6LVyjPvHn8"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                            </iframe>
+                        </div>
+
+                        <!-- UNIVERSIDAD -->
+                        <a href="http://nuevoleon.tecnm.mx/" target="_blank" rel="noopener noreferrer"
+                            class="side-card university-card reveal" style="transition-delay: 0.36s;">
+                            <img src="imagenes/tecnl.webp" alt="Universidad Tecnológica de Nuevo León">
+                            <span class="card-label" data-i18n="experience.university">
+                                Universidad Tecnológica de Nuevo León
+                            </span>
+                        </a>
+
+                    </div>
+                </div>
+
+                <!-- CERTIFICADOS -->
+                <h2 class="section-title reveal" style="transition-delay: 0s;" data-i18n="certificates.title">
+                    Certificados</h2>
+
+                <div class="certificates-grid">
+                    <!-- HTML -->
+                    <a href="imagenes/HTML certificado.pdf" download class="certificate-card hover-info reveal"
+                        style="transition-delay: 0.12s;">
+                        <img src="imagenes/certificado HTML.png" alt="Certificado HTML">
+
+                        <div class="hover-overlay">
+                            <span class="from-left" data-i18n="certificates.completed">
+                                Curso concluido satisfactoriamente
+                            </span>
+                            <span class="from-right" data-i18n="certificates.dateHtml">
+                                Enero del 2023
+                            </span>
+                        </div>
+
+                        <span class="certificate-title">HTML</span>
+                    </a>
+
+                    <!-- CSS -->
+                    <a href="imagenes/CSS certificado.pdf" download class="certificate-card hover-info reveal"
+                        style="transition-delay: 0.24s;">
+                        <img src="imagenes/certificado CSS.png" alt="Certificado CSS">
+
+                        <div class="hover-overlay">
+                            <span class="from-left" data-i18n="certificates.completed">
+                                Curso concluido satisfactoriamente
+                            </span>
+                            <span class="from-right" data-i18n="certificates.dateCss">
+                                Enero del 2023
+                            </span>
+                        </div>
+
+                        <span class="certificate-title">CSS</span>
+                    </a>
+
+                    <!-- JavaScript -->
+                    <div class="certificate-card js-card reveal" style="transition-delay: 0.36s;">
+                        <span class="coming-soon" data-i18n="certificates.comingSoon">
+                            Próximamente
+                        </span>
+                        <span class="certificate-title">JavaScript</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="projects-preview" id="proyectos">
+
+            <h2 class="section-title reveal" style="transition-delay: 0s;" data-i18n="projects.title">
+                Proyectos Destacados
+            </h2>
+
+            <div class="projects-grid">
+
+                <!-- Card 1 -->
+                <div class="project-card reveal" style="transition-delay: 0.12s;">
+
+                    <div class="project-image">
+                        <img src="imagenes/RC1.jpg" alt="Proyecto 1">
+
+                        <div class="project-overlay">
+                            <span class="overlay-text left" data-i18n="projects.rc.left">
+                                RC Asesorias
+                            </span>
+                            <span class="overlay-text right" data-i18n="projects.rc.right">
+                                y Capacitacion Industrial
+                            </span>
+                        </div>
+                    </div>
+
+<div 
+    class="project-description project-link"
+    onclick="window.open('https://martinezsanchez-128.github.io/RC-Asesor-as-y-Capacitaci-n-Industrial/', '_blank')">
+    <h4 data-i18n="projects.rc.title">
+        Empresa de Servicios Industriales
+    </h4>
+
+    <p data-i18n="projects.rc.description">
+        Desarrollo de sitio web corporativo para una empresa dedicada a la capacitación de
+        personal en el área de seguridad industrial...
+    </p>
+</div>
+
+
+                </div>
+
+                <!-- Card 2 -->
+                <div class="project-card reveal" style="transition-delay: 0.24s;">
+
+                    <div class="project-image">
+                        <img src="imagenes/logo-portafolio.png" alt="Proyecto 2">
+
+                        <div class="project-overlay">
+                            <span class="overlay-text left" data-i18n="projects.personal.left">
+                                Mi proyecto personal
+                            </span>
+                            <span class="overlay-text right" data-i18n="projects.personal.right">
+                                como desarrollador freelancer
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <h4 data-i18n="projects.personal.title">
+                            Portafolio Web Freelance
+                        </h4>
+                        <p data-i18n="projects.personal.description">
+                            Desarrollo de mi sitio web personal como freelancer, enfocado en ofrecer servicios de
+                            desarrollo web Front-End. El proyecto fue diseñado para presentar mis habilidades,
+                            experiencia y proyectos, destacando un diseño moderno, responsivo y orientado a la
+                            experiencia del usuario, con el objetivo de atraer clientes y mostrar mi propuesta de
+                            valor profesional.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="project-card reveal" style="transition-delay: 0.36s;">
+
+                    <div class="project-image">
+                        <img src="imagenes/Peligro hombre programando.png" alt="Proyecto 3">
+
+                        <div class="project-overlay">
+                            <span class="overlay-text left" data-i18n="projects.soon.left">
+                                PAGINA EN PROCESO
+                            </span>
+                            <span class="overlay-text right" data-i18n="projects.soon.right">
+                                PROXIMAMENTE
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="project-description">
+                        <h4 data-i18n="projects.soon.title">
+                            Proyecto Web en proceso
+                        </h4>
+                        <p data-i18n="projects.soon.description">
+                            proximamente
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer" id="contacto">
+
+        <div class="footer-container">
+
+            <!-- Marca / About -->
+            <div class="footer-brand reveal" style="transition-delay: 0s;">
+                <h3>Christian Martinez</h3>
+                <p data-i18n="footer.about">
+                    Desarrollador Web Front-End enfocado en crear experiencias digitales modernas,
+                    funcionales y visualmente atractivas.
+                </p>
+            </div>
+
+            <!-- Navegación -->
+            <div class="footer-links reveal" style="transition-delay: 0.12s;">
+                <h4 data-i18n="footer.navigation">Navegación</h4>
+                <ul>
+                    <li><a href="#inicio" data-i18n="nav.home">Inicio</a></li>
+                    <li><a href="#acerca" data-i18n="nav.about">Acerca de mí</a></li>
+                    <li><a href="#habilidades" data-i18n="nav.skills">Habilidades</a></li>
+                    <li><a href="#experiencia" data-i18n="nav.experience">Experiencia</a></li>
+                    <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
+                    <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Contacto / Redes -->
+            <div class="footer-contact reveal" style="transition-delay: 0.24s;">
+                <h4 data-i18n="footer.contact">Contacto</h4>
+
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/528118637710" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <a href="https://wa.me/528118637710" target="_blank" rel="noopener noreferrer" class="footer-btn"
+                    data-i18n="footer.button">
+                    Contáctame
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="footer-bottom">
+            <p data-i18n="footer.rights">
+                © 2025 Christian Martinez · Todos los derechos reservados
+            </p>
+        </div>
+
+    </footer>
+
+    <a href="#" id="wa-float" class="wa-float" aria-label="Abrir WhatsApp" rel="noopener">
+        <svg class="wa-float__icon" viewBox="0 0 32 32" aria-hidden="true">
+            <path fill="currentColor"
+                d="M16.04 2.01c-7.73 0-14 6.27-14 14 0 2.47.65 4.88 1.88 7.02L2 30l7.19-1.88a13.93 13.93 0 006.85 1.76h.01c7.73 0 14-6.27 14-14s-6.27-14-14-14zm8.19 19.86c-.35.98-2.06 1.88-2.83 1.96-.74.08-1.67.11-2.7-.17-.62-.2-1.42-.46-2.46-.9-4.34-1.87-7.18-6.2-7.4-6.48-.22-.28-1.77-2.35-1.77-4.48 0-2.13 1.12-3.18 1.52-3.62.4-.44.88-.55 1.17-.55.29 0 .59 0 .85.01.27.01.63-.1.98.75.35.85 1.2 2.95 1.31 3.16.11.21.18.46.04.74-.14.28-.21.46-.41.7-.21.25-.44.55-.63.74-.21.21-.43.43-.18.85.25.43 1.12 1.85 2.4 2.99 1.65 1.47 3.04 1.93 3.47 2.14.43.21.68.18.93-.11.25-.28 1.06-1.23 1.34-1.65.28-.43.57-.35.96-.21.39.14 2.46 1.16 2.88 1.37.43.21.71.32.82.5.11.18.11 1.02-.25 2z" />
+        </svg>
+    </a>
+
+    <!-- Botón para subir al inicio -->
+    <button id="scrollToTop" title="Ir arriba">↑</button>
+
+    <script src="lang.js" defer></script>
+    <script src="main.js"></script>
+    <!-- WHATSAPP FLOTANTE -->
+    <script src="floating-whatsapp.js"></script>
+
+</body>
+
+</html>

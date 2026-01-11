@@ -1,0 +1,242 @@
+/* Más espacio entre header y título */
+.main {
+  padding-top: 64px;
+}
+
+/* ===== Page Head ===== */
+.page-head{
+  text-align: center;
+  max-width: 920px;
+  margin: 0 auto 18px;
+}
+
+.page-title{
+  margin: 0 0 10px;
+  font-size: clamp(1.5rem, 2.8vw, 2.3rem);
+  color: var(--accent);
+  letter-spacing: .2px;
+  font-family: monospace;
+}
+
+.page-subtitle{
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ===== Type loop title ===== */
+.type-loop{
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+}
+
+.type-text{
+  min-height: 1.2em;
+}
+
+.type-caret{
+  width: 10px;
+  height: 1.05em;
+  background: var(--accent);
+  display: inline-block;
+  border-radius: 2px;
+  animation: caretBlink .9s infinite;
+}
+
+@keyframes caretBlink{
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* ===== Blog layout ===== */
+.blog{
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 20px;
+  align-items: center;
+  margin-bottom: 80px; /* espacio antes del footer */
+}
+
+/* ===== Carta ===== */
+.post{
+  width: min(900px, 100%);
+  margin-inline: auto;
+
+  background: rgba(34,34,34,.45);
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: calc(var(--radius) + 6px);
+  box-shadow: 0 14px 34px rgba(0,0,0,.35);
+  overflow: hidden;
+}
+
+/* ===== Media (imagen) ===== */
+.post-media{
+  position: relative;
+  width: 100%;
+  background: transparent;
+
+  /* ✅ borde/glow difuminado fuerte y notorio */
+  border-radius: var(--radius);
+  box-shadow:
+    0 0 0 2px rgba(255,255,255,.45),
+    0 0 30px rgba(255,255,255,.35),
+    0 0 60px rgba(255,255,255,.25),
+    0 18px 45px rgba(0,0,0,.65);
+}
+
+/* Imagen grande, sin deformarse */
+.post-media img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: inherit;
+  transition: filter .25s ease;
+}
+
+/* Oscurecer más en hover */
+.post-media:hover img{
+  filter: brightness(.55) contrast(1.05);
+}
+
+/* Overlay oscuro para el texto */
+.post-media::after{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.70);
+  opacity: 0;
+  transition: opacity .25s ease;
+  pointer-events: none;
+}
+
+.post-media:hover::after{
+  opacity: 1;
+}
+
+/* ===== Texto overlay ===== */
+.post-content{
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  text-align: center;
+
+  padding: clamp(14px, 2.5vw, 28px);
+  gap: clamp(8px, 1.2vw, 14px);
+
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity .25s ease, transform .25s ease;
+
+  pointer-events: none;
+}
+
+/* Texto escala con la imagen */
+.post-title{
+  margin: 0;
+  color: #fff;
+  letter-spacing: .2px;
+  font-size: clamp(1.05rem, 1.6vw, 1.55rem);
+  text-shadow: 0 10px 22px rgba(0,0,0,.55);
+}
+
+.post-text{
+  margin: 0;
+  color: #fff;
+  line-height: 1.55;
+  font-size: clamp(.95rem, 1.15vw, 1.1rem);
+  text-shadow: 0 10px 22px rgba(0,0,0,.55);
+  max-width: 60ch;
+}
+
+/* Mostrar texto al hover en la imagen */
+.post-media:hover + .post-content{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Mantener visible mientras sigues en imagen/texto (navegadores modernos) */
+.post:has(.post-media:hover) .post-content,
+.post:has(.post-content:hover) .post-content{
+  opacity: 1;
+  transform: translateY(0);
+}
+.post:has(.post-media:hover) .post-media::after,
+.post:has(.post-content:hover) .post-media::after{
+  opacity: 1;
+}
+
+/* Accesibilidad teclado */
+.post:focus-within .post-media::after{
+  opacity: 1;
+}
+.post:focus-within .post-content{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ===== Reveal ===== */
+.reveal{
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .55s ease, transform .55s ease;
+}
+.reveal.is-visible{
+  opacity: 1;
+  transform: translateY(0);
+}
+@media (prefers-reduced-motion: reduce){
+  .reveal, .post-content, .post-media img, .post-media::after{
+    transition: none !important;
+  }
+}
+
+/* ===== Responsive (móvil) ===== */
+@media (max-width: 900px){
+  .blog{
+    align-items: stretch;
+  }
+
+  /* ✅ CAMBIO: ya NO ocupa 100%, se ven bordes laterales */
+  .post{
+    width: min(92%, 640px);
+    margin-inline: auto;
+  }
+
+  .post-content{
+    position: static;
+    opacity: 1;
+    transform: none;
+    padding: 14px;
+    text-align: left;
+    justify-items: start;
+    pointer-events: auto;
+  }
+
+  .post-title{
+    color: var(--accent);
+    text-shadow: none;
+    font-size: 1.15rem;
+  }
+
+  .post-text{
+    color: var(--muted);
+    text-shadow: none;
+    font-size: 1rem;
+    max-width: none;
+  }
+
+  .post-media::after{
+    display: none;
+  }
+
+  .post-media img{
+    filter: none;
+  }
+}

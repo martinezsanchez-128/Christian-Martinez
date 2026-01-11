@@ -1,0 +1,43 @@
+/* Botón volver arriba */
+.scroll-top{
+  position: fixed;
+  right: 30px;
+  top: 120px;              /* arriba sin pegarse al header */
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: none;
+
+  background-color: #00e0b8;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+
+  display: none;           /* se muestra con JS */
+  place-items: center;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: opacity .3s, transform .3s, filter .2s;
+  z-index: 1000;
+}
+
+.scroll-top:hover{
+  filter: brightness(0.9);
+  transform: scale(1.08);
+}
+
+/* Estado visible */
+.scroll-top.is-visible{
+  display: grid;
+}
+
+/* En móvil: más pegado al borde y un poco más abajo */
+@media (max-width: 900px){
+  .scroll-top{
+    right: 12px;
+    top: 90px;
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}

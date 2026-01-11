@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autos | Portafolio</title> <!-- CAMBIAR -->
+
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="autos.css"> 
+  <link rel="stylesheet" href="floating-whatsapp.css">
+  <link rel="stylesheet" href="scroll-top.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <header id="site-header"></header>
+
+  <main class="main">
+  <section class="section">
+    <header class="page-head">
+      <h1 class="page-title type-loop" data-i18n="carsPage.title">
+        <span class="type-text"></span><span class="type-caret" aria-hidden="true"></span>
+      </h1>
+
+      <p class="page-subtitle" data-i18n="carsPage.subtitle">
+        Me encanta el mundo automotriz: diseño, sonido, modificaciones y el detalle detrás de cada máquina,
+        actualmente mi auto es un Kia Forte 2024.
+      </p>
+    </header>
+
+    <div class="blog">
+      <!-- 1: foto + texto -->
+      <article class="post reveal">
+        <div class="post-media">
+          <img src="imagenes/forteinteriores.jpg" alt="Auto deportivo" loading="lazy">
+        </div>
+
+        <div class="post-content">
+          <h2 class="post-title" data-i18n="carsPage.posts.design.title">Diseño</h2>
+          <p class="post-text" data-i18n="carsPage.posts.design.text">
+            Me encanta el diseño interior de mi Kia Forte 2024 porque logra un equilibrio perfecto entre estética,
+            comodidad y funcionalidad. Cada detalle del habitáculo transmite una sensación de modernidad y orden,
+            desde los materiales hasta la distribución de los controles, lo que hace que cada trayecto sea cómodo y
+            agradable, incluso en viajes largos. La ergonomía está claramente pensada para el conductor y los
+            pasajeros, creando una experiencia envolvente que invita a disfrutar el camino.
+          </p>
+        </div>
+      </article>
+
+      <!-- 2: texto + foto -->
+      <article class="post post--reverse reveal">
+        <div class="post-media">
+          <img src="imagenes/auto2.jpeg" alt="Interior de auto" loading="lazy">
+        </div>
+
+        <div class="post-content">
+          <h2 class="post-title" data-i18n="carsPage.posts.engineering.title">Ingeniería</h2>
+          <p class="post-text" data-i18n="carsPage.posts.engineering.text">
+            Su ingeniería es otro aspecto que valoro profundamente. El desempeño del motor, la estabilidad en
+            carretera y la respuesta al conducir me han demostrado que es un vehículo confiable y bien diseñado. Ya
+            sea en ciudad, autopista o carretera, el auto responde con suavidad y seguridad, lo que genera confianza
+            en todo momento y hace que manejarlo sea una experiencia placentera.
+          </p>
+        </div>
+      </article>
+
+      <!-- 3: foto + texto -->
+      <article class="post reveal">
+        <div class="post-media">
+          <img src="imagenes/auto3.jpeg" alt="Auto en carretera" loading="lazy">
+        </div>
+
+        <div class="post-content">
+          <h2 class="post-title" data-i18n="carsPage.posts.experience.title">Experiencia</h2>
+          <p class="post-text" data-i18n="carsPage.posts.experience.text">
+            Además, las experiencias que he vivido viajando por la República Mexicana con este vehículo han reforzado
+            ese vínculo especial. Cada viaje ha sido sinónimo de libertad, descubrimiento y momentos memorables,
+            recorriendo distintos paisajes, climas y caminos sin preocupaciones. El confort, la eficiencia y la
+            sensación de control han convertido cada trayecto en algo más que un simple traslado: en una parte
+            esencial de la experiencia de viajar.
+          </p>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+
+
+  <footer id="site-footer"></footer>
+
+  <a
+  href="#"
+  id="wa-float"
+  class="wa-float"
+  aria-label="Abrir WhatsApp"
+  rel="noopener"
+>
+  <svg
+    class="wa-float__icon"
+    viewBox="0 0 32 32"
+    aria-hidden="true"
+  >
+    <path
+      fill="currentColor"
+      d="M16.04 2.01c-7.73 0-14 6.27-14 14 0 2.47.65 4.88 1.88 7.02L2 30l7.19-1.88a13.93 13.93 0 006.85 1.76h.01c7.73 0 14-6.27 14-14s-6.27-14-14-14zm8.19 19.86c-.35.98-2.06 1.88-2.83 1.96-.74.08-1.67.11-2.7-.17-.62-.2-1.42-.46-2.46-.9-4.34-1.87-7.18-6.2-7.4-6.48-.22-.28-1.77-2.35-1.77-4.48 0-2.13 1.12-3.18 1.52-3.62.4-.44.88-.55 1.17-.55.29 0 .59 0 .85.01.27.01.63-.1.98.75.35.85 1.2 2.95 1.31 3.16.11.21.18.46.04.74-.14.28-.21.46-.41.7-.21.25-.44.55-.63.74-.21.21-.43.43-.18.85.25.43 1.12 1.85 2.4 2.99 1.65 1.47 3.04 1.93 3.47 2.14.43.21.68.18.93-.11.25-.28 1.06-1.23 1.34-1.65.28-.43.57-.35.96-.21.39.14 2.46 1.16 2.88 1.37.43.21.71.32.82.5.11.18.11 1.02-.25 2z"
+    />
+  </svg>
+</a>
+
+<button id="scrollToTop" class="scroll-top" type="button" aria-label="Volver arriba">
+  ▲
+</button>
+
+
+
+
+  <script src="components.js" defer></script>
+  <script src="lang.js" defer></script>
+  <script src="blog-page.js" defer></script>
+  <script src="typewriter.js" defer></script>
+
+  
+<!-- WHATSAPP FLOTANTE -->
+<script src="floating-whatsapp.js" defer></script>
+<script src="scroll-top.js" defer></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+.wa-float{
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 9999;
+
+  width: 56px;
+  height: 56px;
+  border-radius: 999px;
+
+  display: grid;
+  place-items: center;
+
+  background: #25D366; /* WhatsApp */
+  color: #fff;
+  text-decoration: none;
+
+  box-shadow: 0 10px 24px rgba(0,0,0,.22);
+  transform: translateZ(0);
+   transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.wa-float:hover{
+  filter: brightness(0.95);
+  transform: scale(1.05);
+}
+
+.wa-float__icon{
+  width: 26px;
+  height: 26px;
+  color: #fff;
+  display: block;
+}
+
+
+/* Opcional: en pantallas muy pequeñas, súbelo tantito */
+@media (max-width: 480px){
+  .wa-float{
+    right: 12px;
+    bottom: 12px;
+  }
+}
